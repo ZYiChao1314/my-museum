@@ -1,0 +1,13 @@
+# Cloudflare local state
+.wrangler/
+
+# Generated deployment bundle
+deploy/
+
+# Legacy Word README source retained locally after migration
+readme/readme.doc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
