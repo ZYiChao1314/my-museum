@@ -4,6 +4,24 @@
 # Generated deployment bundle
 deploy/
 
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local database and browser-data exports
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep only the current release snapshot in the public source package
+/version/*
+!/version/2.4.4.html
+
 # Legacy Word README source retained locally after migration
 readme/readme.doc
 

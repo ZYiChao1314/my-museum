@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-museum-v2.0.1-root';
+const CACHE_NAME = 'my-museum-v2.4.4-root';
 const APP_SHELL = [
   './index.html',
   './storage.js',
